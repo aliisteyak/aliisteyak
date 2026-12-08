@@ -1,0 +1,22 @@
+
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Local and sensitive configuration
+.env
+.env.*
+*.pem
+*.key
+
+# Editor configuration
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.log
+
+# Alternate certificate copies
+*-alt-copy.pdf
